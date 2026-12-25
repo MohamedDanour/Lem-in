@@ -14,6 +14,7 @@ func bfs(graph map[string][]string, start string) {
 	for len(queue) != 0 {
 		room := queue[0]
 		queue = queue[1:]
+		fmt.Println("checking room", room)
 		for _, neighbor := range graph[room] { // FIX 1
 			if visited[neighbor] { // FIX 2
 				continue
